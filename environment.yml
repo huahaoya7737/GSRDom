@@ -1,0 +1,5 @@
+name: hly
+channels:
+  - https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main
+  - defaults
+prefix: /home/huangluyao/.conda/envs/hly

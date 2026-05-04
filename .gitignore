@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# PyTorch / 训练产物（体积大，且 GitHub 单文件限制 100MB）
+*.pth
+*.pt
+model_weights/
+model_path/
+lr_exp_model_path/
